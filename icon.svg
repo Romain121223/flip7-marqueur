@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+<rect width="180" height="180" fill="#073f45"/>
+<g stroke-width="7" stroke-linecap="round">
+<line x1="90" y1="28" x2="90" y2="12" stroke="#ffc83d"/><line x1="121" y1="36" x2="129" y2="22" stroke="#ff5a4e"/><line x1="144" y1="59" x2="158" y2="51" stroke="#ffc83d"/><line x1="152" y1="90" x2="168" y2="90" stroke="#3ee6d6"/><line x1="144" y1="121" x2="158" y2="129" stroke="#ffc83d"/><line x1="121" y1="144" x2="129" y2="158" stroke="#ff5a4e"/><line x1="90" y1="152" x2="90" y2="168" stroke="#ffc83d"/><line x1="59" y1="144" x2="51" y2="158" stroke="#3ee6d6"/><line x1="36" y1="121" x2="22" y2="129" stroke="#ffc83d"/><line x1="28" y1="90" x2="12" y2="90" stroke="#ff5a4e"/><line x1="36" y1="59" x2="22" y2="51" stroke="#ffc83d"/><line x1="59" y1="36" x2="51" y2="22" stroke="#3ee6d6"/>
+</g>
+<path d="M20 15H80V30L52 88H34L60 30H20Z" fill="#ff5a4e" transform="translate(46,48) scale(0.9)"/>
+<path d="M20 15H80V30L52 88H34L60 30H20Z" fill="#ffffff" transform="translate(43,43) scale(0.9)"/>
+</svg>
